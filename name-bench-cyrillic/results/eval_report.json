@@ -1,0 +1,2636 @@
+{
+  "logicv2": {
+    "comparator": "logicv2",
+    "threshold": 0.7,
+    "overall": {
+      "n": 400,
+      "tp": 146,
+      "fp": 32,
+      "tn": 168,
+      "fn": 54,
+      "precision": 0.8202247191011236,
+      "recall": 0.73,
+      "f1": 0.7724867724867724,
+      "accuracy": 0.785
+    },
+    "by_schema": {
+      "Company": {
+        "n": 175,
+        "tp": 56,
+        "fp": 30,
+        "tn": 61,
+        "fn": 28,
+        "precision": 0.6511627906976745,
+        "recall": 0.6666666666666666,
+        "f1": 0.6588235294117646,
+        "accuracy": 0.6685714285714286
+      },
+      "Organization": {
+        "n": 13,
+        "tp": 1,
+        "fp": 1,
+        "tn": 8,
+        "fn": 3,
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333,
+        "accuracy": 0.6923076923076923
+      },
+      "Person": {
+        "n": 199,
+        "tp": 88,
+        "fp": 1,
+        "tn": 89,
+        "fn": 21,
+        "precision": 0.9887640449438202,
+        "recall": 0.8073394495412844,
+        "f1": 0.8888888888888888,
+        "accuracy": 0.8894472361809045
+      },
+      "Vessel": {
+        "n": 13,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "accuracy": 0.8461538461538461
+      }
+    },
+    "by_quality": {
+      "STRONG": {
+        "n": 150,
+        "tp": 91,
+        "fp": 0,
+        "tn": 46,
+        "fn": 13,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "accuracy": 0.9133333333333333
+      },
+      "MEDIUM": {
+        "n": 231,
+        "tp": 55,
+        "fp": 32,
+        "tn": 116,
+        "fn": 28,
+        "precision": 0.632183908045977,
+        "recall": 0.6626506024096386,
+        "f1": 0.6470588235294118,
+        "accuracy": 0.7402597402597403
+      },
+      "WEAK": {
+        "n": 19,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 13,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.3157894736842105
+      }
+    },
+    "by_category": {
+      "acronym-alias": {
+        "n": 25,
+        "tp": 9,
+        "fp": 0,
+        "tn": 0,
+        "fn": 16,
+        "precision": 1.0,
+        "recall": 0.36,
+        "f1": 0.5294117647058824,
+        "accuracy": 0.36
+      },
+      "cyrillic-latin-person": {
+        "n": 40,
+        "tp": 38,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "accuracy": 0.95
+      },
+      "homoglyph-corruption": {
+        "n": 28,
+        "tp": 21,
+        "fp": 0,
+        "tn": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.75
+      },
+      "legal-form-swap": {
+        "n": 37,
+        "tp": 32,
+        "fp": 0,
+        "tn": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.8648648648648649,
+        "f1": 0.927536231884058,
+        "accuracy": 0.8648648648648649
+      },
+      "near-homonymous-org": {
+        "n": 45,
+        "tp": 0,
+        "fp": 0,
+        "tn": 45,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "numbered-plant-or-branch": {
+        "n": 35,
+        "tp": 0,
+        "fp": 31,
+        "tn": 4,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.11428571428571428
+      },
+      "parent-vs-distinct-subsidiary": {
+        "n": 20,
+        "tp": 0,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "patronymic-omission": {
+        "n": 30,
+        "tp": 13,
+        "fp": 0,
+        "tn": 0,
+        "fn": 17,
+        "precision": 1.0,
+        "recall": 0.43333333333333335,
+        "f1": 0.6046511627906976,
+        "accuracy": 0.43333333333333335
+      },
+      "same-surname-diff-patronymic": {
+        "n": 45,
+        "tp": 0,
+        "fp": 0,
+        "tn": 45,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "similar-translit-person": {
+        "n": 45,
+        "tp": 0,
+        "fp": 1,
+        "tn": 44,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.9777777777777777
+      },
+      "ukrainian-russian-variant": {
+        "n": 37,
+        "tp": 32,
+        "fp": 0,
+        "tn": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.8648648648648649,
+        "f1": 0.927536231884058,
+        "accuracy": 0.8648648648648649
+      },
+      "vessel-cyrillic-latin": {
+        "n": 3,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "accuracy": 0.3333333333333333
+      },
+      "vessel-near-name": {
+        "n": 10,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      }
+    },
+    "calibration": {
+      "STRONG": {
+        "match_n": 104,
+        "match_mean": 0.8742,
+        "nonmatch_n": 46,
+        "nonmatch_mean": 0.3727
+      },
+      "MEDIUM": {
+        "match_n": 83,
+        "match_mean": 0.7732,
+        "nonmatch_n": 148,
+        "nonmatch_mean": 0.5493
+      },
+      "WEAK": {
+        "match_n": 13,
+        "match_mean": 0.1377,
+        "nonmatch_n": 6,
+        "nonmatch_mean": 0.233
+      }
+    },
+    "strong_failure_count": 13,
+    "strong_failures": [
+      {
+        "case_id": "27d4cf35",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное Обществo РНТ",
+        "name2": "Акционерное общество \"РНТ\"",
+        "notes": "INN 7720010693 / OGRN 1027700248256 (us_ofac_sdn vs ua_nsdc_sanctions; real lat-in-cyr homoglyph token 'Обществo')"
+      },
+      {
+        "case_id": "f9f218b8",
+        "schema": "Vessel",
+        "category": "vessel-cyrillic-latin",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Балтик Лидер",
+        "name2": "BALTIC LEADER",
+        "notes": "IMO 9220639 (us_ofac_sdn vs ua_war_sanctions)"
+      },
+      {
+        "case_id": "a8ec8eda",
+        "schema": "Vessel",
+        "category": "vessel-cyrillic-latin",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Пегас",
+        "name2": "Pegas",
+        "notes": "IMO 9256860 (us_ofac_sdn)"
+      },
+      {
+        "case_id": "218f3e65",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.3333,
+        "name1": "Товариство з обмеженою відповідальністю \"Перша експедиційна компанія\"",
+        "name2": "Общество с ограниченной ответственностью \"Первая экспедиционная компания\"",
+        "notes": "INN 7721823853 / OGRN 1147746182748 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "52e65164",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.4713,
+        "name1": "ОOO РУСХИМАЛЬЯНС",
+        "name2": "OOO RUSKHIMALYANS",
+        "notes": "INN 9705082619 / OGRN 5167746407054 (gb_fcdo_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "dd07f41c",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.5136,
+        "name1": "Акціонерне товариство \"Алексинський дослідний механічний завод\"",
+        "name2": "Акционерное Общество “Алексинский опытный механический завод”",
+        "notes": "INN 7111504768 / OGRN 1127154040122 (ua_nsdc_sanctions vs eu_fsf; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "1282fc23",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.6005,
+        "name1": "Акционерное общество \"НПО Стеклопластик\"",
+        "name2": "JOINT-STOCK COMPANY NPO STEKLOPLASTIK",
+        "notes": "INN 5044000039 / OGRN 1035008852097 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "68878915",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.6296,
+        "name1": "Товариство з обмеженою відповідальністю \"Альфа-Лізинг\"",
+        "name2": "ALFA-LIZING OOO",
+        "notes": "INN 7728169439 / OGRN 1027739540400 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "85b413a8",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.6667,
+        "name1": "Артыш Михайлович CАТ",
+        "name2": "Сат Артыш Михайлович",
+        "notes": "INN 170701355866 (eu_fsf vs ua_nsdc_sanctions; real lat-in-cyr homoglyph token 'CАТ')"
+      },
+      {
+        "case_id": "79153c1a",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.6667,
+        "name1": "Леньшин Роман Юрiйович",
+        "name2": "ЛЕНЬШИН Роман Юрьевич",
+        "notes": "INN 773576584106 (ua_nsdc_sanctions vs ua_war_sanctions; real lat-in-cyr homoglyph token 'Юрiйович')"
+      },
+      {
+        "case_id": "ddd11ba7",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.6803,
+        "name1": "ОOO Аеон Девелопмент",
+        "name2": "LLC AEON DEVELOPMENT",
+        "notes": "INN 7704640264 (us_ofac_sdn vs ua_war_sanctions; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "3e676a85",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.6803,
+        "name1": "Пелла-Маш ОOO",
+        "name2": "Pella-Mash LLC",
+        "notes": "INN 4706036197 / OGRN 1144706000922 (gb_fcdo_sanctions vs ua_nsdc_sanctions; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "814f8224",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.6962,
+        "name1": "Іrkut-autotrans LLC",
+        "name2": "Irkut-Avtotrans",
+        "notes": "INN 3810035769 / OGRN 1043801430386 (ua_nsdc_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'Іrkut')"
+      }
+    ],
+    "top_fps": [
+      {
+        "case_id": "7b2e157b",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.8438,
+        "name1": "Відкрите акціонерне товариство «170 ремонтний завод засобів забезпечення польотів»",
+        "name2": "Відкрите акціонерне товариство «720 ремонтний завод засобів забезпечення польотів»",
+        "notes": "INN 5262240714 / OGRN 1095262004771 (ua_nsdc_sanctions) != INN 6725015051 / OGRN 1096725000701 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "6a16299a",
+        "schema": "Person",
+        "quality": "MEDIUM",
+        "category": "similar-translit-person",
+        "score": 0.8214,
+        "name1": "Світлана Малахова",
+        "name2": "Світлана Маслова",
+        "notes": "INN 2361501263 (DOB 1964-08-27, ua_nsdc_sanctions) != INN 391800396736 (DOB 1967-07-12, ua_nsdc_sanctions; same given name, near surname, cyr-cyr)"
+      },
+      {
+        "case_id": "24ad1c2a",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.8169,
+        "name1": "JOINT-STOCK COMPANY \"1015 PLANT FOR REMONTU VOENNO-TECHNICAL IMUSHCHESTVA\"",
+        "name2": "JOINT-STOCK COMPANY \"3821 PLANT FOR REMONTU VOENNO-TECHNICAL IMUSHCHESTVA\"",
+        "notes": "INN 6646015316 (ua_war_sanctions) != INN 4716032385 (ua_war_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "519dc879",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.806,
+        "name1": "АКЦИОНЕРНОЕ ОБЩЕСТВО “195 РЕМОНТНЫЙ ЗАВОД РАКЕТНО-АРТИЛЛЕРИЙСКОГО ВООРУЖЕНИЯ”",
+        "name2": "Акционерное общество \"69 ремонтный завод ракетно-артиллерийского вооружения\"",
+        "notes": "INN 5110002377 / OGRN 1095110000292 (eu_fsf) != INN 3905608915 / OGRN 1093925027734 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "0932e69a",
+        "schema": "Organization",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.806,
+        "name1": "Aktsionerne tovarystvo \"195 remontnyi zavod raketno-artyleriiskoho ozbroiennia\"",
+        "name2": "Aktsionerne tovarystvo \"69 remontnyi zavod raketno-artyleriiskoho ozbroiennia\"",
+        "notes": "INN 5110002377 / OGRN 1095110000292 (ua_nsdc_sanctions) != INN 3905608915 / OGRN 1093925027734 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "a114d3e3",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7969,
+        "name1": "Открытое акционерное общество «170 ремонтный завод средств обеспечения полетов»",
+        "name2": "Открытое акционерное общество «32 ремонтный завод средств обеспечения полетов»",
+        "notes": "INN 5262240714 / OGRN 1095262004771 (ua_nsdc_sanctions) != INN 2510012328 / OGRN 1092510000120 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "b4d02054",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7869,
+        "name1": "Open Joint-Stock Company «720 Repair Plant оf Flight Support»",
+        "name2": "Open Joint-Stock Company «32 Repair Plant Of Flight Support»",
+        "notes": "INN 6725015051 / OGRN 1096725000701 (ua_nsdc_sanctions) != INN 2510012328 / OGRN 1092510000120 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "ac59221b",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7727,
+        "name1": "Акціонерне товариство \"360 авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"308 авіаційний ремонтний завод\"",
+        "notes": "INN 6229059220 / OGRN 1076229003124 (ua_nsdc_sanctions) != INN 3702530967 / OGRN 1073702031754 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "dd8f4736",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7719,
+        "name1": "Открытое акционерное общество \"31 завод авиационного технологического оборудования\"",
+        "name2": "Акционерное общество \"99 завод авиационного технологического оборудования\"",
+        "notes": "INN 6150052190 / OGRN 1066150028955 (ua_nsdc_sanctions) != INN 7751520180 / OGRN 1147746385500 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "df958b06",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7474,
+        "name1": "Відкрите акціонерне товариство \"31 завод авіаційного технологічного обладнання\"",
+        "name2": "Акціонерне товариство \"99 завод авіаційного технологічного обладнання\"",
+        "notes": "INN 6150052190 / OGRN 1066150028955 (ua_nsdc_sanctions) != INN 7751520180 / OGRN 1147746385500 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "042560e9",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Aktsionerne tovarystvo \"81 bronetankovyi remontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo \"163 bronetankovyi remontnyi zavod\"",
+        "notes": "INN 2302060955 / OGRN 1092302000922 (ua_nsdc_sanctions) != INN 2340020470 / OGRN 1092340000356 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "75060fe9",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Aktsionerne tovarystvo \"81 bronetankovyi remontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo «61 Bronetankovyi remontnyi zavod»",
+        "notes": "INN 2302060955 / OGRN 1092302000922 (ua_nsdc_sanctions) != INN 7819310752 / OGRN 1097847131678 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "d60697d8",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Aktsionerne tovarystvo \"810 aviatsiinyi remontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo «121 aviatsiinyi remontnyi zavod»",
+        "notes": "INN 7536080716 / OGRN 1077536006118 (ua_nsdc_sanctions) != INN 5032168904 / OGRN 1075032007544 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "41917748",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Aktsionerne tovarystvo «121 aviatsiinyi remontnyi zavod»",
+        "name2": "Aktsionerne tovarystvo \"419 aviatsiinyi remontnyi zavod\"",
+        "notes": "INN 5032168904 / OGRN 1075032007544 (ua_nsdc_sanctions) != INN 7807343496 / OGRN 1097847146748 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "c6ebe5d8",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "JOINT-STOCK COMPANY \"33 SHIP REPAIR PLANT\"",
+        "name2": "Joint-stock company \"82 ship repair plant\"",
+        "notes": "INN 3901500276 / OGRN 1083925036744 (ua_war_sanctions) != INN 5110002842 / OGRN 1105110000291 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "97668123",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Joint-Stock Company “103 Armored repair plant”",
+        "name2": "Joint-stock company \"144 armored repair plant\"",
+        "notes": "INN 7524015624 / OGRN 1097524000640 (eu_fsf) != INN 6674331056 / OGRN 1096674009332 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "cdaf9e61",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Joint-stock company \"163 armored repair plant\"",
+        "name2": "JOINT-STOCK COMPANY 61 ARMORED REPAIR PLANT",
+        "notes": "INN 2340020470 / OGRN 1092340000356 (ua_nsdc_sanctions) != INN 7819310752 / OGRN 1097847131678 (ua_war_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "15c6303f",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Joint-stock company \"179 ship repair plant\"",
+        "name2": "Joint-stock company \"82 ship repair plant\"",
+        "notes": "INN 2725078713 / OGRN 1082722011680 (ua_nsdc_sanctions) != INN 5110002842 / OGRN 1105110000291 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "763329f0",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акционерное общество \"144 бронетанковый ремонтный завод\"",
+        "name2": "Акционерное общество «560 Бронетанковый ремонтный завод»",
+        "notes": "INN 6674331056 / OGRN 1096674009332 (ua_nsdc_sanctions) != INN 2811005250 / OGRN 1092804000255 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "78e69a62",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акціонерне товариство \"103 бронетанковий ремонтний завод\"",
+        "name2": "Акціонерне товариство «560 Бронетанковий ремонтний завод»",
+        "notes": "INN 7524015624 / OGRN 1097524000640 (ua_nsdc_sanctions) != INN 2811005250 / OGRN 1092804000255 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "81082d80",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акціонерне товариство \"322 авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"356 авіаційний ремонтний завод\"",
+        "notes": "INN 2511055959 / OGRN 1072511004884 (ua_nsdc_sanctions) != INN 6449042335 / OGRN 1076449000870 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "c39c1aa7",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акціонерне товариство \"514 Авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"123 авіаційний ремонтний завод\"",
+        "notes": "INN 6914013187 / OGRN 1076914001141 (ua_nsdc_sanctions) != INN 5322010620 / OGRN 1065332010809 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "210f0348",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акціонерне товариство «218 авіаційний ремонтний завод»",
+        "name2": "Акціонерне товариство \"308 авіаційний ремонтний завод\"",
+        "notes": "INN 4705036363 / OGRN 1074705000072 (ua_nsdc_sanctions) != INN 3702530967 / OGRN 1073702031754 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "da6a4dd1",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7234,
+        "name1": "Акціонерне товариство «218 авіаційний ремонтний завод»",
+        "name2": "Акціонерне товариство \"356 авіаційний ремонтний завод\"",
+        "notes": "INN 4705036363 / OGRN 1074705000072 (ua_nsdc_sanctions) != INN 6449042335 / OGRN 1076449000870 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "503b1abc",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.7045,
+        "name1": "JOINT-STOCK COMPANY 41 CENTRAL RAILWAY EQUIPMENT PLANT",
+        "name2": "JOINT-STOCK COMPANY 192 CENTRAL RAILWAY EQUIPMENT PLANT",
+        "notes": "INN 5027150193 / OGRN 1095027006722 (ua_war_sanctions) != INN 3233502418 / OGRN 1093254005899 (ua_war_sanctions; distinct numbered entities)"
+      }
+    ],
+    "top_fns": [
+      {
+        "case_id": "d0ae93bd",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "CHKPZ",
+        "name2": "Публичное Акционерное Общество “Челябинский Кузнечно-Прессовый Завод”",
+        "notes": "INN 7449006184 / OGRN 1027402696023 (us_ofac_sdn vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "cbd1bd96",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "JSC GTLK",
+        "name2": "Государственная транспортная лизинговая компания",
+        "notes": "INN 7720261827 / OGRN 1027739407189 (eu_fsf vs gb_fcdo_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "801fc65e",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "KGKPZ",
+        "name2": "KAZANSKII GOSUDARSTVENNYI KAZENNYI POROKHOVOI ZAVOD",
+        "notes": "INN 1656025681 / OGRN 1031624002937 (gb_fcdo_sanctions vs us_ofac_sdn; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "ed0be430",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "MOEX",
+        "name2": "PJSC Moscow Exchange MICEX-RTS",
+        "notes": "INN 7702077840 / OGRN 1027739387411 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "2c2bcd42",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "NSD",
+        "name2": "National Settlement Depository (NSD)",
+        "notes": "INN 7702165310 / OGRN 1027739132563 (gb_fcdo_sanctions vs eu_fsf; explicit acronym + full name)"
+      },
+      {
+        "case_id": "ca54bb1d",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "VGTRK",
+        "name2": "Всероссийская государственная телевизионная и радиовещательная компания (ВГТРК)",
+        "notes": "INN 7714012839 / OGRN 1027700310076 (ua_nsdc_sanctions vs gb_fcdo_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "25b23024",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "АО РНПК",
+        "name2": "Российская Национальная Перестраховочная Компания",
+        "notes": "INN 7706440687 / OGRN 1167746727378 (ua_nsdc_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "b6c3b6fa",
+        "schema": "Organization",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "GRU",
+        "name2": "ГЛАВНОЕ РАЗВЕДЫВАТЕЛЬНОЕ УПРАВЛЕНИЕ",
+        "notes": "INN 7734114678 (gb_fcdo_sanctions vs us_ofac_sdn; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "0b8a764c",
+        "schema": "Organization",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "MIPT",
+        "name2": "Moscow Institute of Physics and Technology",
+        "notes": "INN 5008000788 / OGRN 1027739386135 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "27d4cf35",
+        "schema": "Company",
+        "quality": "STRONG",
+        "category": "homoglyph-corruption",
+        "score": 0.0,
+        "name1": "Акционерное Обществo РНТ",
+        "name2": "Акционерное общество \"РНТ\"",
+        "notes": "INN 7720010693 / OGRN 1027700248256 (us_ofac_sdn vs ua_nsdc_sanctions; real lat-in-cyr homoglyph token 'Обществo')"
+      },
+      {
+        "case_id": "f9f218b8",
+        "schema": "Vessel",
+        "quality": "STRONG",
+        "category": "vessel-cyrillic-latin",
+        "score": 0.0,
+        "name1": "Балтик Лидер",
+        "name2": "BALTIC LEADER",
+        "notes": "IMO 9220639 (us_ofac_sdn vs ua_war_sanctions)"
+      },
+      {
+        "case_id": "a8ec8eda",
+        "schema": "Vessel",
+        "quality": "STRONG",
+        "category": "vessel-cyrillic-latin",
+        "score": 0.0,
+        "name1": "Пегас",
+        "name2": "Pegas",
+        "notes": "IMO 9256860 (us_ofac_sdn)"
+      },
+      {
+        "case_id": "081ac10a",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "legal-form-swap",
+        "score": 0.2121,
+        "name1": "Акціонерне товариство \"РТ-Авто\"",
+        "name2": "JOINT-STOCK COMPANY \"RT-AUTO\"",
+        "notes": "INN 7709851082 / OGRN 1107746247850 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "c9441770",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.2448,
+        "name1": "Банк «ВБРР» (АО)",
+        "name2": "АТ \"Всеросійський банк розвитку регіонів\"",
+        "notes": "INN 7736153344 / OGRN 1027739186914 (ru_cbr_banks vs ua_nsdc_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "5435b8e0",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.25,
+        "name1": "LLC TROS",
+        "name2": "Общество с ограниченной ответственностью «Технология развития открытых систем»",
+        "notes": "INN 7706818288 / OGRN 5147746464256 (gb_fcdo_sanctions vs ua_nsdc_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "67bf8bb9",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.2828,
+        "name1": "STC LLC",
+        "name2": "Special Technology Center Ltd",
+        "notes": "INN 7802170553 / OGRN 1037804018614 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "b202ccc4",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.2941,
+        "name1": "UBRD PJSC",
+        "name2": "PJSC Ural Bank For Reconstruction And Development",
+        "notes": "INN 6608008004 / OGRN 1026600000350 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "218f3e65",
+        "schema": "Company",
+        "quality": "STRONG",
+        "category": "ukrainian-russian-variant",
+        "score": 0.3333,
+        "name1": "Товариство з обмеженою відповідальністю \"Перша експедиційна компанія\"",
+        "name2": "Общество с ограниченной ответственностью \"Первая экспедиционная компания\"",
+        "notes": "INN 7721823853 / OGRN 1147746182748 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "e2732aa2",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.3504,
+        "name1": "PJSC UAC",
+        "name2": "PJSC United Aircraft Corporation",
+        "notes": "INN 7708619320 / OGRN 1067759884598 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "cc348e44",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "ukrainian-russian-variant",
+        "score": 0.3617,
+        "name1": "Публічне акціонерне товариство «Об-Іртиське річкове пароплавство»",
+        "name2": "Публичное акционерное общество «Обь-Иртышское речное пароходство»",
+        "notes": "INN 7202029735 / OGRN 1027200836960 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "412e6e95",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.3684,
+        "name1": "LLC AKM",
+        "name2": "LLC “AK MICROTECH”",
+        "notes": "INN 7731339867 / OGRN 5167746451648 (ua_war_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "ed90cd5f",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "ukrainian-russian-variant",
+        "score": 0.4521,
+        "name1": "Акціонерне товариство \"Міжнародний центр зі збагачення урану\"",
+        "name2": "Акционерное общество \"Международный центр по обогащению урана\"",
+        "notes": "INN 3801091245 / OGRN 1073801006982 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "52e65164",
+        "schema": "Company",
+        "quality": "STRONG",
+        "category": "homoglyph-corruption",
+        "score": 0.4713,
+        "name1": "ОOO РУСХИМАЛЬЯНС",
+        "name2": "OOO RUSKHIMALYANS",
+        "notes": "INN 9705082619 / OGRN 5167746407054 (gb_fcdo_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "269bbe9b",
+        "schema": "Person",
+        "quality": "MEDIUM",
+        "category": "patronymic-omission",
+        "score": 0.5072,
+        "name1": "Zhuchkovskyi Oleksandr Hryhorovych",
+        "name2": "Aleksander Zhuchkovskiy",
+        "notes": "INN 781697836992 (ua_nsdc_sanctions vs us_ofac_sdn; full patronymic vs 2-part name, lat-lat)"
+      },
+      {
+        "case_id": "dd07f41c",
+        "schema": "Company",
+        "quality": "STRONG",
+        "category": "ukrainian-russian-variant",
+        "score": 0.5136,
+        "name1": "Акціонерне товариство \"Алексинський дослідний механічний завод\"",
+        "name2": "Акционерное Общество “Алексинский опытный механический завод”",
+        "notes": "INN 7111504768 / OGRN 1127154040122 (ua_nsdc_sanctions vs eu_fsf; UA vs RU Cyrillic org name)"
+      }
+    ],
+    "threshold_sweep": {
+      "0.60": {
+        "n": 400,
+        "tp": 171,
+        "fp": 84,
+        "tn": 116,
+        "fn": 29,
+        "precision": 0.6705882352941176,
+        "recall": 0.855,
+        "f1": 0.7516483516483516,
+        "accuracy": 0.7175
+      },
+      "0.65": {
+        "n": 400,
+        "tp": 164,
+        "fp": 66,
+        "tn": 134,
+        "fn": 36,
+        "precision": 0.7130434782608696,
+        "recall": 0.82,
+        "f1": 0.7627906976744185,
+        "accuracy": 0.745
+      },
+      "0.70": {
+        "n": 400,
+        "tp": 146,
+        "fp": 32,
+        "tn": 168,
+        "fn": 54,
+        "precision": 0.8202247191011236,
+        "recall": 0.73,
+        "f1": 0.7724867724867724,
+        "accuracy": 0.785
+      },
+      "0.75": {
+        "n": 400,
+        "tp": 134,
+        "fp": 9,
+        "tn": 191,
+        "fn": 66,
+        "precision": 0.9370629370629371,
+        "recall": 0.67,
+        "f1": 0.7813411078717202,
+        "accuracy": 0.8125
+      },
+      "0.80": {
+        "n": 400,
+        "tp": 128,
+        "fp": 5,
+        "tn": 195,
+        "fn": 72,
+        "precision": 0.9624060150375939,
+        "recall": 0.64,
+        "f1": 0.7687687687687687,
+        "accuracy": 0.8075
+      },
+      "0.85": {
+        "n": 400,
+        "tp": 118,
+        "fp": 0,
+        "tn": 200,
+        "fn": 82,
+        "precision": 1.0,
+        "recall": 0.59,
+        "f1": 0.7421383647798743,
+        "accuracy": 0.795
+      }
+    }
+  },
+  "levenshtein": {
+    "comparator": "levenshtein",
+    "threshold": 0.7,
+    "overall": {
+      "n": 400,
+      "tp": 17,
+      "fp": 28,
+      "tn": 172,
+      "fn": 183,
+      "precision": 0.37777777777777777,
+      "recall": 0.085,
+      "f1": 0.13877551020408163,
+      "accuracy": 0.4725
+    },
+    "by_schema": {
+      "Company": {
+        "n": 175,
+        "tp": 2,
+        "fp": 18,
+        "tn": 73,
+        "fn": 82,
+        "precision": 0.1,
+        "recall": 0.023809523809523808,
+        "f1": 0.038461538461538464,
+        "accuracy": 0.42857142857142855
+      },
+      "Organization": {
+        "n": 13,
+        "tp": 0,
+        "fp": 3,
+        "tn": 6,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.46153846153846156
+      },
+      "Person": {
+        "n": 199,
+        "tp": 14,
+        "fp": 7,
+        "tn": 83,
+        "fn": 95,
+        "precision": 0.6666666666666666,
+        "recall": 0.12844036697247707,
+        "f1": 0.21538461538461537,
+        "accuracy": 0.48743718592964824
+      },
+      "Vessel": {
+        "n": 13,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "accuracy": 0.8461538461538461
+      }
+    },
+    "by_quality": {
+      "STRONG": {
+        "n": 150,
+        "tp": 17,
+        "fp": 3,
+        "tn": 43,
+        "fn": 87,
+        "precision": 0.85,
+        "recall": 0.16346153846153846,
+        "f1": 0.2741935483870968,
+        "accuracy": 0.4
+      },
+      "MEDIUM": {
+        "n": 231,
+        "tp": 0,
+        "fp": 25,
+        "tn": 123,
+        "fn": 83,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.5324675324675324
+      },
+      "WEAK": {
+        "n": 19,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 13,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.3157894736842105
+      }
+    },
+    "by_category": {
+      "acronym-alias": {
+        "n": 25,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 25,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.0
+      },
+      "cyrillic-latin-person": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 40,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.0
+      },
+      "homoglyph-corruption": {
+        "n": 28,
+        "tp": 9,
+        "fp": 0,
+        "tn": 0,
+        "fn": 19,
+        "precision": 1.0,
+        "recall": 0.32142857142857145,
+        "f1": 0.4864864864864865,
+        "accuracy": 0.32142857142857145
+      },
+      "legal-form-swap": {
+        "n": 37,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 37,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.0
+      },
+      "near-homonymous-org": {
+        "n": 45,
+        "tp": 0,
+        "fp": 0,
+        "tn": 45,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "numbered-plant-or-branch": {
+        "n": 35,
+        "tp": 0,
+        "fp": 21,
+        "tn": 14,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.4
+      },
+      "parent-vs-distinct-subsidiary": {
+        "n": 20,
+        "tp": 0,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "patronymic-omission": {
+        "n": 30,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.0
+      },
+      "same-surname-diff-patronymic": {
+        "n": 45,
+        "tp": 0,
+        "fp": 0,
+        "tn": 45,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      },
+      "similar-translit-person": {
+        "n": 45,
+        "tp": 0,
+        "fp": 7,
+        "tn": 38,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.8444444444444444
+      },
+      "ukrainian-russian-variant": {
+        "n": 37,
+        "tp": 7,
+        "fp": 0,
+        "tn": 0,
+        "fn": 30,
+        "precision": 1.0,
+        "recall": 0.1891891891891892,
+        "f1": 0.3181818181818182,
+        "accuracy": 0.1891891891891892
+      },
+      "vessel-cyrillic-latin": {
+        "n": 3,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "accuracy": 0.3333333333333333
+      },
+      "vessel-near-name": {
+        "n": 10,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0
+      }
+    },
+    "calibration": {
+      "STRONG": {
+        "match_n": 104,
+        "match_mean": 0.1476,
+        "nonmatch_n": 46,
+        "nonmatch_mean": 0.0525
+      },
+      "MEDIUM": {
+        "match_n": 83,
+        "match_mean": 0.0,
+        "nonmatch_n": 148,
+        "nonmatch_mean": 0.1565
+      },
+      "WEAK": {
+        "match_n": 13,
+        "match_mean": 0.0,
+        "nonmatch_n": 6,
+        "nonmatch_mean": 0.0
+      }
+    },
+    "strong_failure_count": 90,
+    "strong_failures": [
+      {
+        "case_id": "c982876f",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Адальби Люлевич ШХАГОШЕВ",
+        "name2": "Adalbi Lyulevich SHKHAGOSHEV",
+        "notes": "INN 071303999740 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "cb3f3a92",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Александр Викторович ГУСЕВ",
+        "name2": "Aleksandr Viktorovich GUSEV",
+        "notes": "INN 366307834243 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "8ddb0bac",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Александр Владимирович ЛУЗЯНИН",
+        "name2": "Aleksandr Vladimirovich LUZYANIN",
+        "notes": "INN 526002444457 (ua_nsdc_sanctions vs eu_fsf; transliteration)"
+      },
+      {
+        "case_id": "ad0f9f80",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Александр Вячеславович КУРЕНКОВ",
+        "name2": "Alexander Vyacheslavovich KURENKOV",
+        "notes": "INN 502723272765 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "9a0e2e66",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Александр Юрьевич БОРОДАЙ",
+        "name2": "Aleksandr Yurevich Boroday",
+        "notes": "INN 772916358810 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "f0ce042e",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Валерий Карлович ГАРТУНГ",
+        "name2": "Valery Karlovich GARTUNG",
+        "notes": "INN 744800588288 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "b50b7abb",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Валерий Сергеевич СЕЛЕЗНЕВ",
+        "name2": "Valery Sergeevich SELEZNEV",
+        "notes": "INN 254001975614 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "8ab4e793",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Виктория Викторовна Николаева",
+        "name2": "Victoria Viktorovna NIKOLAEVA",
+        "notes": "INN 253802353758 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "5ea32e9c",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Володимир Васильович САЛЬДО",
+        "name2": "Volodymir Vasilyovich SALDO",
+        "notes": "INN 231536720470 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "8319d118",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Глеб Сергеевич НИКИТИН",
+        "name2": "Gleb Sergeyevich NIKITIN",
+        "notes": "INN 782605357120 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "296e687a",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Дмитрий Юрьевич ЛЕЛИКОВ",
+        "name2": "Dmitriy Yurievich LELIKOV",
+        "notes": "INN 616304102463 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "0775b0f8",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Константин Борисович КУДРЯВЦЕВ",
+        "name2": "Konstantin Borisovich KUDRYAVTSEV",
+        "notes": "INN 524807259943 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "dcc31b86",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Максим Алексеевич ГУЛИН",
+        "name2": "Maxim Alexeyevich Gulin",
+        "notes": "INN 741115022166 (eu_fsf vs us_ofac_sdn; transliteration)"
+      },
+      {
+        "case_id": "3c821642",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Марина Вениаминовна ГАРТУНГ",
+        "name2": "Marina Veniaminovna GARTUNG",
+        "notes": "INN 744800870894 (ua_nsdc_sanctions vs eu_fsf; transliteration)"
+      },
+      {
+        "case_id": "0ac8613a",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Ольга Валерьевна ПОЗДНЯКОВА",
+        "name2": "Olga Valerievna Pozdniakova",
+        "notes": "INN 615519445596 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "a9e8b4a3",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Ольга Николаевна Алимова",
+        "name2": "Olga Nikolaevna ALIMOVA",
+        "notes": "INN 645106389814 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "13095c61",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Сергей Георгиевич ЛЕВЧЕНКО",
+        "name2": "Sergey Georgievich LEVCHENKO",
+        "notes": "INN 380113251886 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "975c2436",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Сергей Николаевич СТАНКЕВИЧ",
+        "name2": "Sergey Nikolayevich Stankevich",
+        "notes": "INN 392201212149 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "6951cf6e",
+        "schema": "Person",
+        "category": "cyrillic-latin-person",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Юрий Владимирович ИВАКИН",
+        "name2": "Yuri Vladimirovich Ivakin",
+        "notes": "INN 027805405693 (eu_fsf vs gb_fcdo_sanctions; transliteration)"
+      },
+      {
+        "case_id": "45904ace",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "OОО «АТЛАНТ АЭРО»",
+        "name2": "ТОВ \"АТЛАНТ АЕРО\"",
+        "notes": "INN 6154165878 / OGRN 1236100025633 (eu_fsf vs ua_nsdc_sanctions; real lat-in-cyr homoglyph token 'OОО')"
+      },
+      {
+        "case_id": "b5272604",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Tipografiya Іrkut LLC",
+        "name2": "Tipografiya Irkut",
+        "notes": "INN 3810035293 / OGRN 1043801429099 (ua_nsdc_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'Іrkut')"
+      },
+      {
+        "case_id": "814f8224",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Іrkut-autotrans LLC",
+        "name2": "Irkut-Avtotrans",
+        "notes": "INN 3810035769 / OGRN 1043801430386 (ua_nsdc_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'Іrkut')"
+      },
+      {
+        "case_id": "533e8d6e",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Іrkut-remstroi LLC",
+        "name2": "Irkut-Remstroi",
+        "notes": "INN 3810035310 / OGRN 1043801429110 (ua_nsdc_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'Іrkut')"
+      },
+      {
+        "case_id": "790547dc",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Кapo-zhilbіtservis LLC",
+        "name2": "UK KAPO-Zhilbytservis OOO",
+        "notes": "INN 1661022862 / OGRN 1081690080450 (ua_nsdc_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'Кapo')"
+      },
+      {
+        "case_id": "ddd11ba7",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ОOO Аеон Девелопмент",
+        "name2": "LLC AEON DEVELOPMENT",
+        "notes": "INN 7704640264 (us_ofac_sdn vs ua_war_sanctions; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "52e65164",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ОOO РУСХИМАЛЬЯНС",
+        "name2": "OOO RUSKHIMALYANS",
+        "notes": "INN 9705082619 / OGRN 5167746407054 (gb_fcdo_sanctions vs us_ofac_sdn; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "e717c8c4",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ПАО Сoвкoмбaнк",
+        "name2": "ПАО \"Совкомбанк\"",
+        "notes": "INN 4401116480 / OGRN 1144400000425 (gb_fcdo_sanctions vs ru_cbr_banks; real lat-in-cyr homoglyph token 'Сoвкoмбaнк')"
+      },
+      {
+        "case_id": "3e676a85",
+        "schema": "Company",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Пелла-Маш ОOO",
+        "name2": "Pella-Mash LLC",
+        "notes": "INN 4706036197 / OGRN 1144706000922 (gb_fcdo_sanctions vs ua_nsdc_sanctions; real cyr-in-lat homoglyph token 'ОOO')"
+      },
+      {
+        "case_id": "652ea85a",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Andreev Evgenіі",
+        "name2": "ANDREEV Evgeniy Evgenevich",
+        "notes": "INN 910812143740 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Evgenіі')"
+      },
+      {
+        "case_id": "2788f1b9",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Aнатолий Жамалович БИФОВ",
+        "name2": "Бифов Анатолий Жамалович",
+        "notes": "INN 070109752701 (eu_fsf vs gb_fcdo_sanctions; real lat-in-cyr homoglyph token 'Aнатолий')"
+      },
+      {
+        "case_id": "b34045f8",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Edvabnik Valerіі",
+        "name2": "EDVABNIK Valeriy Grigorevich",
+        "notes": "INN 540207813763 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Valerіі')"
+      },
+      {
+        "case_id": "a78cb5ac",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "POROKHNYA Evgenіі",
+        "name2": "POROKHNYA Evgeny Viktorovich",
+        "notes": "INN 563003017634 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Evgenіі')"
+      },
+      {
+        "case_id": "9bbce50d",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "SHUMILOVA ЕLENA",
+        "name2": "SHUMILOVA Elena Borisovna",
+        "notes": "INN 212904553220 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'ЕLENA')"
+      },
+      {
+        "case_id": "85b413a8",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Артыш Михайлович CАТ",
+        "name2": "Сат Артыш Михайлович",
+        "notes": "INN 170701355866 (eu_fsf vs ua_nsdc_sanctions; real lat-in-cyr homoglyph token 'CАТ')"
+      },
+      {
+        "case_id": "b9634a49",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Кonovalov Valentin",
+        "name2": "KONOVALOV Valentin Olegovich",
+        "notes": "INN 245511371781 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Кonovalov')"
+      },
+      {
+        "case_id": "f1b82fc9",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Мashkov Vladimir",
+        "name2": "MASHKOV Vladimir Lvovich",
+        "notes": "INN 770703580831 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Мashkov')"
+      },
+      {
+        "case_id": "64ca18eb",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Мikhailov Stanislav",
+        "name2": "MIKHAILOV Stanislav Vladimirovich",
+        "notes": "INN 772865070411 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Мikhailov')"
+      },
+      {
+        "case_id": "1a283ca9",
+        "schema": "Person",
+        "category": "homoglyph-corruption",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Тsyganova Victoria",
+        "name2": "TSYGANOVA Viktoria Yurievna",
+        "notes": "INN 504410475190 (ua_nsdc_sanctions vs ua_war_sanctions; real cyr-in-lat homoglyph token 'Тsyganova')"
+      },
+      {
+        "case_id": "812c88d4",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "АО \"Банк ДОМ.РФ\"",
+        "name2": "Joint Stock Company Bank DOM.RF",
+        "notes": "INN 7725038124 / OGRN 1037739527077 (ru_cbr_banks vs eu_fsf; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "5fa25d97",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "АО \"Сбербанк - АСТ\"",
+        "name2": "Sberbank-AST JSC",
+        "notes": "INN 7707308480 / OGRN 1027707000441 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "e2c4b28d",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "АО НПП ГЕОФИЗИКА КОСМОС",
+        "name2": "AO NPP Geofizika Kosmos",
+        "notes": "INN 7718649612 / OGRN 5077746924074 (gb_fcdo_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "d40448e9",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "АО “НПП ‘Исток’ им. Шокина”",
+        "name2": "Joint-Stock Company «NPP «Istok» im. Shokina»",
+        "notes": "INN 5050108496 / OGRN 1135050007400 (eu_fsf vs ua_nsdc_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "285bf39e",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное Общество “Микрон”",
+        "name2": "MIKRON JSC",
+        "notes": "INN 7735007358 / OGRN 1027700073466 (eu_fsf vs gb_fcdo_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "006a6e8b",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное общество \"Верхнеуфалейский завод \"Уралэлемент\"",
+        "name2": "JOINT-STOCK COMPANY VERHNEUFALEYSKY ZAVOD URALELEMENT",
+        "notes": "INN 7402006277 / OGRN 1047401500046 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "1282fc23",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное общество \"НПО Стеклопластик\"",
+        "name2": "JOINT-STOCK COMPANY NPO STEKLOPLASTIK",
+        "notes": "INN 5044000039 / OGRN 1035008852097 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "0c9907a5",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное общество \"Научно-исследовательское проектно-технологическое бюро \"Онега\"",
+        "name2": "JSC Nauchno-Issledovatelskoye Proyektno-Tekhnologicheskoye Byuro Onega",
+        "notes": "INN 2902057961 / OGRN 1082902000213 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "ce495520",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное общество \"Пермский завод \"Машиностроитель\"",
+        "name2": "Joint Stock Company Permskiy Zavod Mashinostroitel",
+        "notes": "INN 5906075029 / OGRN 1075906004217 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "09581031",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акционерное общество \"Равенство\"",
+        "name2": "JOINT-STOCK COMPANY \"RAVENSTVO\"",
+        "notes": "INN 7805395957 / OGRN 1069847101169 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "50f50583",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ОАО \"УК ЕПК\"",
+        "name2": "UK EPK OJSC",
+        "notes": "INN 7723557068 / OGRN 1057749391028 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "bde532a5",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ООО \"ИТЕКМА\"",
+        "name2": "ITEKMA OOO",
+        "notes": "INN 5074050189 / OGRN 1145074004723 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "3172b5f8",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ООО НПФ \"Техполиком\"",
+        "name2": "NPF TECHPOLIKOM LLC",
+        "notes": "INN 7701025126 / OGRN 1027700504413 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "f2e55124",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Общество с ограниченной ответственностью \"Антэлс\"",
+        "name2": "LLC \"ANTELS\"",
+        "notes": "INN 6025034034 / OGRN 1096025002590 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "2a612d8c",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Общество с ограниченной ответственностью \"Билдинг менеджмент\"",
+        "name2": "OOO BILDING MENEDZHMENT",
+        "notes": "INN 7703413861 / OGRN 1167746703464 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "fefaf1d3",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Общество с ограниченной ответственностью \"Контур\"",
+        "name2": "Kontur LLC",
+        "notes": "INN 5077029058 / OGRN 1145043002345 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "a09bc5d6",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Публичное акционерное общество \"Орскнефтеоргсинтез\"",
+        "name2": "PUBLIC JOINT STOCK COMPANY \"ORSKNEFTEORGSINTEZ\"",
+        "notes": "INN 5615002700 / OGRN 1025601998498 (ua_nsdc_sanctions vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "b4a50779",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Сибирское ПГО АО",
+        "name2": "JSC SIBIRSKOE PGO",
+        "notes": "INN 2465106613 (us_ofac_sdn vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "68878915",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Товариство з обмеженою відповідальністю \"Альфа-Лізинг\"",
+        "name2": "ALFA-LIZING OOO",
+        "notes": "INN 7728169439 / OGRN 1027739540400 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "a5d6e329",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Товариство з обмеженою відповідальністю \"Девайс консалтинг\"",
+        "name2": "Devais Konsalting OOO",
+        "notes": "INN 7814128203 / OGRN 1027807571550 (ua_nsdc_sanctions vs us_ofac_sdn; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "36810b08",
+        "schema": "Company",
+        "category": "legal-form-swap",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Южморгеология АО",
+        "name2": "Yuzhmorgeologiya JSC",
+        "notes": "INN 2304070606 (us_ofac_sdn vs ua_war_sanctions; RU/UA vs EN legal form + transliteration)"
+      },
+      {
+        "case_id": "e705a244",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"106 експериментальний оптико-механічний завод\"",
+        "name2": "Акционерное общество \"106 экспериментальный оптико-механический завод\"",
+        "notes": "INN 7718824504 / OGRN 1107746882803 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "dd07f41c",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"Алексинський дослідний механічний завод\"",
+        "name2": "Акционерное Общество “Алексинский опытный механический завод”",
+        "notes": "INN 7111504768 / OGRN 1127154040122 (ua_nsdc_sanctions vs eu_fsf; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "f102b108",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"Балтійська АЕС\"",
+        "name2": "Акционерное общество \"Балтийская АЭС\"",
+        "notes": "INN 3904612644 / OGRN 1103925017448 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "68d4ca7d",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"НЕВЗ-Керамікс\"",
+        "name2": "Акционерное общество \"НЭВЗ-Керамикс\"",
+        "notes": "INN 5402542732 / OGRN 1115476112025 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "5eff967b",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"Обороненерго\"",
+        "name2": "АО Оборонэнерго",
+        "notes": "INN 7704726225 / OGRN 1097746264230 (ua_nsdc_sanctions vs eu_fsf; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "3e749118",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство \"Сарапульський електрогенераторний завод\"",
+        "name2": "Акционерное общество \"Сарапульский электрогенераторный завод\"",
+        "notes": "INN 1827001683 / OGRN 1021800992190 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "0ca34691",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Акціонерне товариство Банк \"Северный морской путь\"",
+        "name2": "Акционерное Общество Банк Северный Морской Путь",
+        "notes": "INN 7750005482 / OGRN 1097711000078 (ua_nsdc_sanctions vs us_ofac_sdn; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "21693736",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Відкрите акціонерне товариство \"Гіпрошахт\"",
+        "name2": "Открытое акционерное общество \"Гипрошахт\"",
+        "notes": "INN 7841361960 / OGRN 1077847408902 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "5372a88c",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Товариство з обмеженою відповідальністю \"Міландр ЕК\"",
+        "name2": "Общество с ограниченной ответственностью \"Миландр ЭК\"",
+        "notes": "INN 7735578947 / OGRN 1117746552494 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "218f3e65",
+        "schema": "Company",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Товариство з обмеженою відповідальністю \"Перша експедиційна компанія\"",
+        "name2": "Общество с ограниченной ответственностью \"Первая экспедиционная компания\"",
+        "notes": "INN 7721823853 / OGRN 1147746182748 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "6efece62",
+        "schema": "Organization",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Санкт-Петербурзький медико-соціальний інститут",
+        "name2": "Санкт-Петербургский медико-социальный институт",
+        "notes": "INN 7839301210 / OGRN 1047855032631 (ua_nsdc_sanctions; UA vs RU Cyrillic org name)"
+      },
+      {
+        "case_id": "2236bed2",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Буторіна Оксана Юріївна",
+        "name2": "Butorina Oksana Yuriyivna",
+        "notes": "INN 861202366271 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "bd87846c",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ГАВРІЛОВ Володимир Андрійович",
+        "name2": "GAVRILOV Vladimir Andreevich",
+        "notes": "INN 781430028095 (ua_war_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "572bf189",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Гончаров Михайло Юрійович",
+        "name2": "Honcharov Mykhailo Yuriiovych",
+        "notes": "INN 366206850658 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "320a88a7",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Дьомкін Володимир Васильович",
+        "name2": "Дёмкин Владимир Васильевич",
+        "notes": "INN 720308820696 (ua_nsdc_sanctions; UA Cyrillic vs RU Cyrillic)"
+      },
+      {
+        "case_id": "bd40c323",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Кісляков Юрій Васильович",
+        "name2": "Kysliakov Yurii Vasylovych",
+        "notes": "INN 771511236114 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "9080c7a9",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Мурванідзе Борис Юрійович",
+        "name2": "Murvanidze Borys Yuriiovych",
+        "notes": "INN 370261805500 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "7f81973d",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Ноговіцин Андрій Анатолійович",
+        "name2": "Ноговицын Андрей Анатольевич",
+        "notes": "INN 272113343683 (ua_nsdc_sanctions; UA Cyrillic vs RU Cyrillic)"
+      },
+      {
+        "case_id": "2f698b03",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Ніколаєв Марк Сергійович",
+        "name2": "Nikolaiev Mark Serhiiovych",
+        "notes": "INN 501405170870 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "3de1b76e",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "ПРОЗОРОВ Володимир Сергійович",
+        "name2": "PROZOROV Vladimir Sergeevich",
+        "notes": "INN 505007580804 (ua_war_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "99b85987",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Пономарьов Андрій Юрійович",
+        "name2": "Ponomarov Andrii Yuriiovych",
+        "notes": "INN 183300965344 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "753366d5",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Прохошин Дмитро Станіславович",
+        "name2": "PROKHOSHIN Dmitriy Stanislavovich",
+        "notes": "INN 781617170452 (ua_nsdc_sanctions vs ua_war_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "30c52a6e",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "САВІН Дмитро Сергійович",
+        "name2": "SAVIN Dmitriy Sergeevich",
+        "notes": "INN 773272699779 (ua_war_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "755cc3a4",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Соловйов Костянтин Юрійович",
+        "name2": "Soloviov Kostiantyn Yuriiovych",
+        "notes": "INN 166300088953 (ua_nsdc_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "4b968ec4",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Сьоміна Анна Володимирівна",
+        "name2": "Сёмина Анна Владимировна",
+        "notes": "INN 301703758246 (ua_nsdc_sanctions; UA Cyrillic vs RU Cyrillic)"
+      },
+      {
+        "case_id": "4ed9e0c6",
+        "schema": "Person",
+        "category": "ukrainian-russian-variant",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Сєров Петро Миколайович",
+        "name2": "SEROV Petr Nikolaevich",
+        "notes": "INN 616831692570 (ua_nsdc_sanctions vs ua_war_sanctions; UA Cyrillic vs RU Latin)"
+      },
+      {
+        "case_id": "f9f218b8",
+        "schema": "Vessel",
+        "category": "vessel-cyrillic-latin",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Балтик Лидер",
+        "name2": "BALTIC LEADER",
+        "notes": "IMO 9220639 (us_ofac_sdn vs ua_war_sanctions)"
+      },
+      {
+        "case_id": "a8ec8eda",
+        "schema": "Vessel",
+        "category": "vessel-cyrillic-latin",
+        "outcome": "FN",
+        "score": 0.0,
+        "name1": "Пегас",
+        "name2": "Pegas",
+        "notes": "IMO 9256860 (us_ofac_sdn)"
+      },
+      {
+        "case_id": "4d047886",
+        "schema": "Person",
+        "category": "similar-translit-person",
+        "outcome": "FP",
+        "score": 0.8235,
+        "name1": "Володимир Хромов",
+        "name2": "Володимир Харісов",
+        "notes": "INN 773605429838 (DOB 1977-08-15, ua_nsdc_sanctions) != INN 771409047194 (DOB 1947-08-11, ua_nsdc_sanctions; same given name, near surname, cyr-cyr)"
+      },
+      {
+        "case_id": "577c5794",
+        "schema": "Person",
+        "category": "similar-translit-person",
+        "outcome": "FP",
+        "score": 0.8125,
+        "name1": "Alekseeva Elena",
+        "name2": "Alekseeva Galina",
+        "notes": "INN 774314153672 (DOB 1965-12-23, ua_nsdc_sanctions) != INN 710603392280 (DOB 1954-11-28, ua_nsdc_sanctions; same surname, diff given name, lat-lat)"
+      },
+      {
+        "case_id": "d38929a2",
+        "schema": "Person",
+        "category": "similar-translit-person",
+        "outcome": "FP",
+        "score": 0.7778,
+        "name1": "Nikolaev Vladimir",
+        "name2": "Nikolaev Vladislav",
+        "notes": "INN 270303011202 (DOB 1975-11-20, ua_nsdc_sanctions) != INN 340734822255 (DOB 2006-09-07, ua_nsdc_sanctions; same surname, diff given name, lat-lat)"
+      }
+    ],
+    "top_fps": [
+      {
+        "case_id": "ccb0bf1d",
+        "schema": "Organization",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9792,
+        "name1": "Aktsionerne tovarystvo \"33 sudnoremontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo \"30 sudnoremontnyi zavod\"",
+        "notes": "INN 3901500276 / OGRN 1083925036744 (ua_nsdc_sanctions) != INN 2512304968 / OGRN 1102503001083 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "7b2e157b",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9756,
+        "name1": "Відкрите акціонерне товариство «170 ремонтний завод засобів забезпечення польотів»",
+        "name2": "Відкрите акціонерне товариство «720 ремонтний завод засобів забезпечення польотів»",
+        "notes": "INN 5262240714 / OGRN 1095262004771 (ua_nsdc_sanctions) != INN 6725015051 / OGRN 1096725000701 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "0932e69a",
+        "schema": "Organization",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9747,
+        "name1": "Aktsionerne tovarystvo \"195 remontnyi zavod raketno-artyleriiskoho ozbroiennia\"",
+        "name2": "Aktsionerne tovarystvo \"69 remontnyi zavod raketno-artyleriiskoho ozbroiennia\"",
+        "notes": "INN 5110002377 / OGRN 1095110000292 (ua_nsdc_sanctions) != INN 3905608915 / OGRN 1093925027734 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "81082d80",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.963,
+        "name1": "Акціонерне товариство \"322 авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"356 авіаційний ремонтний завод\"",
+        "notes": "INN 2511055959 / OGRN 1072511004884 (ua_nsdc_sanctions) != INN 6449042335 / OGRN 1076449000870 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "ac59221b",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.963,
+        "name1": "Акціонерне товариство \"360 авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"308 авіаційний ремонтний завод\"",
+        "notes": "INN 6229059220 / OGRN 1076229003124 (ua_nsdc_sanctions) != INN 3702530967 / OGRN 1073702031754 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "a114d3e3",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.962,
+        "name1": "Открытое акционерное общество «170 ремонтный завод средств обеспечения полетов»",
+        "name2": "Открытое акционерное общество «32 ремонтный завод средств обеспечения полетов»",
+        "notes": "INN 5262240714 / OGRN 1095262004771 (ua_nsdc_sanctions) != INN 2510012328 / OGRN 1092510000120 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "c6ebe5d8",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9524,
+        "name1": "JOINT-STOCK COMPANY \"33 SHIP REPAIR PLANT\"",
+        "name2": "Joint-stock company \"82 ship repair plant\"",
+        "notes": "INN 3901500276 / OGRN 1083925036744 (ua_war_sanctions) != INN 5110002842 / OGRN 1105110000291 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "b4d02054",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9508,
+        "name1": "Open Joint-Stock Company «720 Repair Plant оf Flight Support»",
+        "name2": "Open Joint-Stock Company «32 Repair Plant Of Flight Support»",
+        "notes": "INN 6725015051 / OGRN 1096725000701 (ua_nsdc_sanctions) != INN 2510012328 / OGRN 1092510000120 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "042560e9",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9483,
+        "name1": "Aktsionerne tovarystvo \"81 bronetankovyi remontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo \"163 bronetankovyi remontnyi zavod\"",
+        "notes": "INN 2302060955 / OGRN 1092302000922 (ua_nsdc_sanctions) != INN 2340020470 / OGRN 1092340000356 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "519dc879",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9481,
+        "name1": "АКЦИОНЕРНОЕ ОБЩЕСТВО “195 РЕМОНТНЫЙ ЗАВОД РАКЕТНО-АРТИЛЛЕРИЙСКОГО ВООРУЖЕНИЯ”",
+        "name2": "Акционерное общество \"69 ремонтный завод ракетно-артиллерийского вооружения\"",
+        "notes": "INN 5110002377 / OGRN 1095110000292 (eu_fsf) != INN 3905608915 / OGRN 1093925027734 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "75060fe9",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9474,
+        "name1": "Aktsionerne tovarystvo \"81 bronetankovyi remontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo «61 Bronetankovyi remontnyi zavod»",
+        "notes": "INN 2302060955 / OGRN 1092302000922 (ua_nsdc_sanctions) != INN 7819310752 / OGRN 1097847131678 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "24ad1c2a",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9459,
+        "name1": "JOINT-STOCK COMPANY \"1015 PLANT FOR REMONTU VOENNO-TECHNICAL IMUSHCHESTVA\"",
+        "name2": "JOINT-STOCK COMPANY \"3821 PLANT FOR REMONTU VOENNO-TECHNICAL IMUSHCHESTVA\"",
+        "notes": "INN 6646015316 (ua_war_sanctions) != INN 4716032385 (ua_war_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "503b1abc",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9455,
+        "name1": "JOINT-STOCK COMPANY 41 CENTRAL RAILWAY EQUIPMENT PLANT",
+        "name2": "JOINT-STOCK COMPANY 192 CENTRAL RAILWAY EQUIPMENT PLANT",
+        "notes": "INN 5027150193 / OGRN 1095027006722 (ua_war_sanctions) != INN 3233502418 / OGRN 1093254005899 (ua_war_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "4340a100",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9444,
+        "name1": "Акционерное общество \"322 авиационный ремонтный завод\"",
+        "name2": "Акционерное общество \"711 авиационный ремонтный завод\"",
+        "notes": "INN 2511055959 / OGRN 1072511004884 (ua_nsdc_sanctions) != INN 3604016369 / OGRN 1063604012790 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "3b6f5540",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9444,
+        "name1": "Акционерное общество \"419 авиационный ремонтный завод\"",
+        "name2": "Акционерное общество \"360 авиационный ремонтный завод\"",
+        "notes": "INN 7807343496 / OGRN 1097847146748 (ua_nsdc_sanctions) != INN 6229059220 / OGRN 1076229003124 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "c39c1aa7",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9444,
+        "name1": "Акціонерне товариство \"514 Авіаційний ремонтний завод\"",
+        "name2": "Акціонерне товариство \"123 авіаційний ремонтний завод\"",
+        "notes": "INN 6914013187 / OGRN 1076914001141 (ua_nsdc_sanctions) != INN 5322010620 / OGRN 1065332010809 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "a04339c8",
+        "schema": "Organization",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9388,
+        "name1": "Aktsionerne tovarystvo \"179 sudnoremontnyi zavod\"",
+        "name2": "Aktsionerne tovarystvo \"30 sudnoremontnyi zavod\"",
+        "notes": "INN 2725078713 / OGRN 1082722011680 (ua_nsdc_sanctions) != INN 2512304968 / OGRN 1102503001083 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "15c6303f",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9302,
+        "name1": "Joint-stock company \"179 ship repair plant\"",
+        "name2": "Joint-stock company \"82 ship repair plant\"",
+        "notes": "INN 2725078713 / OGRN 1082722011680 (ua_nsdc_sanctions) != INN 5110002842 / OGRN 1105110000291 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "210f0348",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.9259,
+        "name1": "Акціонерне товариство «218 авіаційний ремонтний завод»",
+        "name2": "Акціонерне товариство \"308 авіаційний ремонтний завод\"",
+        "notes": "INN 4705036363 / OGRN 1074705000072 (ua_nsdc_sanctions) != INN 3702530967 / OGRN 1073702031754 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "97668123",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.913,
+        "name1": "Joint-Stock Company “103 Armored repair plant”",
+        "name2": "Joint-stock company \"144 armored repair plant\"",
+        "notes": "INN 7524015624 / OGRN 1097524000640 (eu_fsf) != INN 6674331056 / OGRN 1096674009332 (ua_nsdc_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "cdaf9e61",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "numbered-plant-or-branch",
+        "score": 0.913,
+        "name1": "Joint-stock company \"163 armored repair plant\"",
+        "name2": "JOINT-STOCK COMPANY 61 ARMORED REPAIR PLANT",
+        "notes": "INN 2340020470 / OGRN 1092340000356 (ua_nsdc_sanctions) != INN 7819310752 / OGRN 1097847131678 (ua_war_sanctions; distinct numbered entities)"
+      },
+      {
+        "case_id": "4d047886",
+        "schema": "Person",
+        "quality": "STRONG",
+        "category": "similar-translit-person",
+        "score": 0.8235,
+        "name1": "Володимир Хромов",
+        "name2": "Володимир Харісов",
+        "notes": "INN 773605429838 (DOB 1977-08-15, ua_nsdc_sanctions) != INN 771409047194 (DOB 1947-08-11, ua_nsdc_sanctions; same given name, near surname, cyr-cyr)"
+      },
+      {
+        "case_id": "6a16299a",
+        "schema": "Person",
+        "quality": "MEDIUM",
+        "category": "similar-translit-person",
+        "score": 0.8235,
+        "name1": "Світлана Малахова",
+        "name2": "Світлана Маслова",
+        "notes": "INN 2361501263 (DOB 1964-08-27, ua_nsdc_sanctions) != INN 391800396736 (DOB 1967-07-12, ua_nsdc_sanctions; same given name, near surname, cyr-cyr)"
+      },
+      {
+        "case_id": "577c5794",
+        "schema": "Person",
+        "quality": "STRONG",
+        "category": "similar-translit-person",
+        "score": 0.8125,
+        "name1": "Alekseeva Elena",
+        "name2": "Alekseeva Galina",
+        "notes": "INN 774314153672 (DOB 1965-12-23, ua_nsdc_sanctions) != INN 710603392280 (DOB 1954-11-28, ua_nsdc_sanctions; same surname, diff given name, lat-lat)"
+      },
+      {
+        "case_id": "7173152d",
+        "schema": "Person",
+        "quality": "MEDIUM",
+        "category": "similar-translit-person",
+        "score": 0.8125,
+        "name1": "Shvedova Galina",
+        "name2": "Shuvalova Galina",
+        "notes": "INN 524906149807 (DOB 1956-02-23, ua_nsdc_sanctions) != INN 2496513986 (DOB 1968-05-08, ua_nsdc_sanctions; same given name, near surname, lat-lat)"
+      }
+    ],
+    "top_fns": [
+      {
+        "case_id": "d0ae93bd",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "CHKPZ",
+        "name2": "Публичное Акционерное Общество “Челябинский Кузнечно-Прессовый Завод”",
+        "notes": "INN 7449006184 / OGRN 1027402696023 (us_ofac_sdn vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "2986f425",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "JSC BBR Bank",
+        "name2": "Aktsionerne tovarystvo \"BBR Bank\"",
+        "notes": "INN 3900001002 / OGRN 1027700074775 (eu_fsf vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "cbd1bd96",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "JSC GTLK",
+        "name2": "Государственная транспортная лизинговая компания",
+        "notes": "INN 7720261827 / OGRN 1027739407189 (eu_fsf vs gb_fcdo_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "9385f108",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "JSC LOMO",
+        "name2": "JointStock Company \"Lomo\"",
+        "notes": "INN 7804002321 / OGRN 1027802498514 (eu_fsf vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "320a430b",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "JSC VNIIRT",
+        "name2": "All-Russian research institute of radio engineering JSC (VNIIRT JSC)",
+        "notes": "INN 7701315700 / OGRN 1027701015352 (eu_fsf vs gb_fcdo_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "801fc65e",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "KGKPZ",
+        "name2": "KAZANSKII GOSUDARSTVENNYI KAZENNYI POROKHOVOI ZAVOD",
+        "notes": "INN 1656025681 / OGRN 1031624002937 (gb_fcdo_sanctions vs us_ofac_sdn; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "412e6e95",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "LLC AKM",
+        "name2": "LLC “AK MICROTECH”",
+        "notes": "INN 7731339867 / OGRN 5167746451648 (ua_war_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "5435b8e0",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "LLC TROS",
+        "name2": "Общество с ограниченной ответственностью «Технология развития открытых систем»",
+        "notes": "INN 7706818288 / OGRN 5147746464256 (gb_fcdo_sanctions vs ua_nsdc_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "ed0be430",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "MOEX",
+        "name2": "PJSC Moscow Exchange MICEX-RTS",
+        "notes": "INN 7702077840 / OGRN 1027739387411 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "2c2bcd42",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "NSD",
+        "name2": "National Settlement Depository (NSD)",
+        "notes": "INN 7702165310 / OGRN 1027739132563 (gb_fcdo_sanctions vs eu_fsf; explicit acronym + full name)"
+      },
+      {
+        "case_id": "d9589a59",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "PJSC ALROSA",
+        "name2": "Aktsionernaya kompaniya ALROSA PAO",
+        "notes": "INN 1433000147 / OGRN 1021400967092 (us_ofac_sdn vs gb_fcdo_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "e2732aa2",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "PJSC UAC",
+        "name2": "PJSC United Aircraft Corporation",
+        "notes": "INN 7708619320 / OGRN 1067759884598 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "8b87fd6e",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "STAN LLC",
+        "name2": "Limited Liability Company \"Stan\"",
+        "notes": "INN 7703712332 / OGRN 1097746813010 (eu_fsf vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "67bf8bb9",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "STC LLC",
+        "name2": "Special Technology Center Ltd",
+        "notes": "INN 7802170553 / OGRN 1037804018614 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "b202ccc4",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "UBRD PJSC",
+        "name2": "PJSC Ural Bank For Reconstruction And Development",
+        "notes": "INN 6608008004 / OGRN 1026600000350 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "ca54bb1d",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "VGTRK",
+        "name2": "Всероссийская государственная телевизионная и радиовещательная компания (ВГТРК)",
+        "notes": "INN 7714012839 / OGRN 1027700310076 (ua_nsdc_sanctions vs gb_fcdo_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "3300d587",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "VTB Bank",
+        "name2": "Aktsionerne tovarystvo \"VTB BANK\"",
+        "notes": "INN 7702070139 / OGRN 1027739609391 (eu_fsf vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "7d029acd",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "АО «ВАД»",
+        "name2": "CJSC VAD Aktsionernoe Obshchestvo VAD",
+        "notes": "INN 7802059185 / OGRN 1037804006811 (eu_fsf vs gb_fcdo_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "25b23024",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "АО РНПК",
+        "name2": "Российская Национальная Перестраховочная Компания",
+        "notes": "INN 7706440687 / OGRN 1167746727378 (ua_nsdc_sanctions vs eu_fsf; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "c9441770",
+        "schema": "Company",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "Банк «ВБРР» (АО)",
+        "name2": "АТ \"Всеросійський банк розвитку регіонів\"",
+        "notes": "INN 7736153344 / OGRN 1027739186914 (ru_cbr_banks vs ua_nsdc_sanctions; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "110239d8",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "Банк ЗЕНИТ",
+        "name2": "Банк ЗЕНИТ (публичное акционерное общество)",
+        "notes": "INN 7729405872 / OGRN 1027739056927 (gb_fcdo_sanctions vs ru_cbr_banks; explicit acronym + full name)"
+      },
+      {
+        "case_id": "bbb59efb",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "ООО ЦСТ",
+        "name2": "Tovarystvo z obmezhenoiu vidpovidalnistiu \"TsST\"",
+        "notes": "INN 1841015504 / OGRN 1101841007938 (gb_fcdo_sanctions vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "79604883",
+        "schema": "Company",
+        "quality": "MEDIUM",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "ПАО \"КАМАЗ\"",
+        "name2": "Закрите акціонерне товариство \"Краснодарський автоцентр Камаз\"",
+        "notes": "INN 1650032058 / OGRN 1021602013971 (eu_fsf vs ua_nsdc_sanctions; explicit acronym + full name)"
+      },
+      {
+        "case_id": "b6c3b6fa",
+        "schema": "Organization",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "GRU",
+        "name2": "ГЛАВНОЕ РАЗВЕДЫВАТЕЛЬНОЕ УПРАВЛЕНИЕ",
+        "notes": "INN 7734114678 (gb_fcdo_sanctions vs us_ofac_sdn; acronym vs expanded full name)"
+      },
+      {
+        "case_id": "0b8a764c",
+        "schema": "Organization",
+        "quality": "WEAK",
+        "category": "acronym-alias",
+        "score": 0.0,
+        "name1": "MIPT",
+        "name2": "Moscow Institute of Physics and Technology",
+        "notes": "INN 5008000788 / OGRN 1027739386135 (gb_fcdo_sanctions vs eu_fsf; acronym vs expanded full name)"
+      }
+    ]
+  }
+}
