@@ -23,7 +23,6 @@ Example Colab runs:
 from __future__ import annotations
 
 import argparse
-import json
 import math
 import os
 import random
@@ -32,6 +31,7 @@ import time
 from pathlib import Path
 from typing import Any, Optional
 
+import jiter
 import numpy as np
 import pandas as pd
 import torch
@@ -454,7 +454,7 @@ def train_one_fold(
                 "span_threshold": span_thr,
             }
             torch.save(model.state_dict(), fold_dir / "best_model.pt")
-            (fold_dir / "fold_meta.json").write_text(json.dumps(best_meta, indent=2), encoding="utf-8")
+            (fold_dir / "fold_meta.json").write_bytes(jiter.to_json(best_meta, indent=2))
 
     assert best_preds is not None
     return {"meta": best_meta, "oof_preds": best_preds}
@@ -497,7 +497,7 @@ def main() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     out_dir = Path(args.out_dir) if args.out_dir else default_output_dir(args.run_name)
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "train_config.json").write_text(json.dumps(vars(args), indent=2), encoding="utf-8")
+    (out_dir / "train_config.json").write_bytes(jiter.to_json(vars(args), indent=2))
 
     records = load_unlp_train(args.data_dir)
     teacher_map = load_teacher_predictions(args.teacher_preds)
@@ -559,7 +559,7 @@ def main() -> None:
         "global_span_threshold": global_span_thr,
         "fold_summaries": fold_summaries,
     }
-    (out_dir / "oof_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (out_dir / "oof_summary.json").write_bytes(jiter.to_json(summary, indent=2))
 
     print("\n==================== UNLP 2025 OOF SUMMARY ====================")
     print(f"  Model                  : {args.model} (folds={selected_folds}, n={len(oof_ids)})")

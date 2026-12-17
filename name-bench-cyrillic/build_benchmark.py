@@ -21,13 +21,14 @@ from __future__ import annotations
 import collections
 import csv
 import glob
-import json
 import random
 import re
 import unicodedata
 from dataclasses import asdict, dataclass
 from difflib import SequenceMatcher
 from pathlib import Path
+
+import jiter
 
 DATA_DIR = Path("/tmp/ukraine-ml/name-bench-cyrillic/data")
 OUT_DIR = Path("/tmp/ukraine-ml/name-bench-cyrillic")
@@ -221,9 +222,9 @@ def load_entities() -> tuple[dict[str, dict], dict[str, dict]]:
 
     for fp in sorted(glob.glob(str(DATA_DIR / "*.ftm.json"))):
         ds = Path(fp).name.replace(".ftm.json", "")
-        with open(fp, encoding="utf-8") as fh:
+        with open(fp, "rb") as fh:
             for line in fh:
-                ent = json.loads(line)
+                ent = jiter.from_json(line)
                 schema = ent.get("schema")
                 if schema not in ("Person", "Company", "Organization", "LegalEntity", "Vessel"):
                     continue
@@ -1498,8 +1499,8 @@ def main() -> None:
             })
 
     prov_path = OUT_DIR / "provenance.json"
-    with prov_path.open("w", encoding="utf-8") as fh:
-        json.dump(
+    prov_path.write_bytes(
+        jiter.to_json(
             {
                 "case_group": CASE_GROUP,
                 "total_pairs": len(rows),
@@ -1515,10 +1516,9 @@ def main() -> None:
                 ],
                 "rows": [asdict(r) for r in rows],
             },
-            fh,
-            ensure_ascii=False,
             indent=2,
         )
+    )
     print(f"\nWrote {csv_path} and {prov_path}")
 
 

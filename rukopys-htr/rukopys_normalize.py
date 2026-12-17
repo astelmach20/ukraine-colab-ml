@@ -1,10 +1,10 @@
 """Parse raw model replies into dataset-format regions [{bbox, type, text}].
 
-No third-party dependencies. Used by run_api.py / run_vllm.py (is the reply parseable?) and score.py.
+Uses jiter for fast strict and partial JSON parsing. Used by run_api.py / run_vllm.py (is the reply parseable?) and score.py.
 
 What it accepts:
   * a JSON array of regions, a {"regions": [...]} object, a ```json fenced block, or a reply truncated
-    mid-array (complete objects are kept; a regex fallback handles broken braces);
+    mid-array (parsed via jiter partial_mode; a regex fallback handles broken braces);
   * bbox as [x1, y1, x2, y2], "x1 y1 x2 y2" or "(x1,y1),(x2,y2)"; Qwen-style `bbox_2d` in the same order;
   * Google-style `box_2d` / `box` in [y_min, x_min, y_max, x_max] order (Gemini and Gemma answer this way
     even when asked for another key) -- swapped to [x1, y1, x2, y2] here;
@@ -13,8 +13,9 @@ What it accepts:
 """
 from __future__ import annotations
 
-import json
 import re
+
+import jiter
 
 VALID_TYPES = frozenset({"handwritten", "printed", "formula", "table",
                          "annotation", "image", "graph"})
@@ -64,11 +65,17 @@ def _loose_regions(s: str) -> list:
         x = _LOOSE_TEXT.search(chunk)
         if x:
             try:
-                reg["text"] = json.loads('"' + x.group(1) + '"')
-            except json.JSONDecodeError:
+                reg["text"] = jiter.from_json(('"' + x.group(1) + '"').encode("utf-8"))
+            except ValueError:
                 reg["text"] = x.group(1)
         out.append(reg)
     return out
+
+
+def _unwrap_regions(parsed) -> list:
+    if isinstance(parsed, dict):          # json_schema object wrapper
+        parsed = parsed.get("regions", [])
+    return parsed if isinstance(parsed, list) else []
 
 
 def extract_json(raw: str):
@@ -77,45 +84,30 @@ def extract_json(raw: str):
     if s.startswith("```"):
         s = _FENCE_CLOSE.sub("", _FENCE_OPEN.sub("", s)).strip()
     try:
-        parsed = json.loads(s)
-    except json.JSONDecodeError:
+        parsed = jiter.from_json(s.encode("utf-8"))
+    except ValueError:
         pass
     else:
-        if isinstance(parsed, dict):          # json_schema object wrapper
-            parsed = parsed.get("regions", [])
-        return (parsed if isinstance(parsed, list) else []), False
+        return _unwrap_regions(parsed), False
 
-    start = s.find("[")
-    if start == -1:
-        return _loose_regions(s), True
-    objs, depth, cur, instr, esc = [], 0, "", False, False
-    for ch in s[start + 1:]:
-        if depth == 0 and ch not in "{ \n\t\r,":
-            if ch == "]":
-                break
+    objs: list = []
+    candidates = [s]
+    starts = sorted({idx for idx in (s.find("["), s.find("{")) if idx > 0})
+    for idx in starts:
+        candidates.append(s[idx:])
+    for cand in candidates:
+        try:
+            parsed = jiter.from_json(cand.encode("utf-8"), partial_mode="trailing-strings")
+        except ValueError:
             continue
-        cur += ch
-        if instr:
-            if esc:
-                esc = False
-            elif ch == "\\":
-                esc = True
-            elif ch == '"':
-                instr = False
-        elif ch == '"':
-            instr = True
-        elif ch == "{":
-            depth += 1
-        elif ch == "}":
-            depth -= 1
-            if depth == 0:
-                try:
-                    objs.append(json.loads(cur.strip().lstrip(",").strip()))
-                except json.JSONDecodeError:
-                    pass
-                cur = ""
+        unwrapped = _unwrap_regions(parsed)
+        if any(isinstance(r, dict) for r in unwrapped):
+            objs = unwrapped
+            break
+
     loose = _loose_regions(s)
-    return (loose if len(loose) > len(objs) else objs), True
+    valid_objs = sum(1 for r in objs if isinstance(r, dict))
+    return (loose if len(loose) > valid_objs else objs), True
 
 
 def region_type(region: dict) -> str:

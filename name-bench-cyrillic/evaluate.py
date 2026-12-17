@@ -10,10 +10,11 @@ from __future__ import annotations
 
 import argparse
 import collections
-import json
 import sys
 import types
 from pathlib import Path
+
+import jiter
 
 # If system PyICU is not installed, provide a thin icu.Transliterator shim
 # backed by rigour._core.maybe_ascii (Rust ICU4X) + text_unidecode.
@@ -176,8 +177,7 @@ def main() -> int:
             reports[comp_name]["threshold_sweep"] = sweep
 
     report_path = args.out_dir / "eval_report.json"
-    with report_path.open("w", encoding="utf-8") as fh:
-        json.dump(reports, fh, ensure_ascii=False, indent=2)
+    report_path.write_bytes(jiter.to_json(reports, indent=2))
     console.print(f"\nSaved full JSON report to [cyan]{report_path}[/cyan]")
     return 0
 

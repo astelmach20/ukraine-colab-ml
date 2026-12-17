@@ -63,8 +63,9 @@ Recent changes
 0.9348
 """
 
-import json
 import re
+
+import jiter
 import pandas as pd
 
 
@@ -645,8 +646,9 @@ def _parse_regions(regions_str, image_name, is_submission=True):
     if pd.isna(regions_str) or regions_str == "":
         return []
     try:
-        regions = json.loads(regions_str)
-    except (json.JSONDecodeError, TypeError) as e:
+        raw_bytes = regions_str.encode("utf-8") if isinstance(regions_str, str) else regions_str
+        regions = jiter.from_json(raw_bytes)
+    except (ValueError, TypeError) as e:
         raise ParticipantVisibleError(
             f'{label} for image "{image_name}": invalid JSON in regions column. Error: {e}'
         )

@@ -4,6 +4,7 @@
 #   "numpy",
 #   "pandas",
 #   "pyarrow",
+#   "jiter==0.20.1",
 # ]
 # ///
 """Live zero-GPU smoke test for the UNLP 2025 Manipulation & Span Detection pipeline.
