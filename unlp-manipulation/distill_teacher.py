@@ -17,12 +17,12 @@ corpora with research-permissive licenses) fully complies with task rules.
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 from pathlib import Path
 from typing import Any
 
+import jiter
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
@@ -66,8 +66,8 @@ def parse_teacher_json(raw: str, text: str) -> tuple[dict[str, float], list[tupl
     if not m:
         return probs, spans
     try:
-        obj = json.loads(m.group(0))
-    except json.JSONDecodeError:
+        obj = jiter.from_json(m.group(0).encode("utf-8"))
+    except ValueError:
         return probs, spans
 
     raw_probs = obj.get("probs") or {}
@@ -98,9 +98,9 @@ def run_teacher_generation(args: argparse.Namespace) -> None:
     done_ids: set[str] = set()
     rows: list[dict[str, Any]] = []
     if jsonl_ckpt.exists():
-        for line in jsonl_ckpt.read_text(encoding="utf-8").splitlines():
+        for line in jsonl_ckpt.read_bytes().splitlines():
             if line.strip():
-                r = json.loads(line)
+                r = jiter.from_json(line)
                 done_ids.add(r["id"])
                 rows.append(r)
         print(f"Resumed {len(done_ids)} teacher-labeled posts from {jsonl_ckpt}")
@@ -124,7 +124,7 @@ def run_teacher_generation(args: argparse.Namespace) -> None:
     )
     model.eval()
 
-    with open(jsonl_ckpt, "a", encoding="utf-8") as fh:
+    with open(jsonl_ckpt, "ab") as fh:
         for idx, rec in enumerate(records, 1):
             if rec["id"] in done_ids:
                 continue
@@ -154,7 +154,7 @@ def run_teacher_generation(args: argparse.Namespace) -> None:
                 **probs,
                 "trigger_words": str(spans) if spans else "",
             }
-            fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+            fh.write(jiter.to_json(row) + b"\n")
             fh.flush()
             rows.append(row)
             if idx % 25 == 0 or idx == len(records):

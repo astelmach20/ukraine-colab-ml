@@ -13,11 +13,11 @@ Example:
 from __future__ import annotations
 
 import argparse
-import json
 import sys
 from pathlib import Path
 from typing import Any
 
+import jiter
 import numpy as np
 import pandas as pd
 import torch
@@ -48,10 +48,10 @@ def evaluate_checkpoint_dir(
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     use_bf16 = device.type == "cuda" and torch.cuda.is_bf16_supported()
 
-    train_cfg = json.loads((checkpoint_dir / "train_config.json").read_text(encoding="utf-8"))
+    train_cfg = jiter.from_json((checkpoint_dir / "train_config.json").read_bytes())
     oof_summary_path = checkpoint_dir / "oof_summary.json"
     oof_summary = (
-        json.loads(oof_summary_path.read_text(encoding="utf-8"))
+        jiter.from_json(oof_summary_path.read_bytes())
         if oof_summary_path.exists()
         else {}
     )
@@ -166,8 +166,8 @@ def evaluate_checkpoint_dir(
         }
     )
     sub_sd.to_csv(checkpoint_dir / f"submission_spans_{usage}.csv", index=False)
-    (checkpoint_dir / f"test_eval_{usage}.json").write_text(
-        json.dumps(eval_out, indent=2), encoding="utf-8"
+    (checkpoint_dir / f"test_eval_{usage}.json").write_bytes(
+        jiter.to_json(eval_out, indent=2)
     )
 
     print(f"\n==================== UNLP 2025 TEST EVAL ({n_folds}-fold ensemble) ====================")

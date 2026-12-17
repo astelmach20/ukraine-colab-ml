@@ -28,13 +28,13 @@ Example Colab runs:
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import random
 import sys
 from pathlib import Path
 from typing import Any, Optional
 
+import jiter
 import torch
 from torch.utils.data import Dataset
 
@@ -224,9 +224,7 @@ def train(args: argparse.Namespace) -> None:
     set_seed(args.seed)
     out_dir = Path(args.out_dir) if args.out_dir else default_output_dir(args.run_name)
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "train_config.json").write_text(
-        json.dumps(vars(args), indent=2), encoding="utf-8"
-    )
+    (out_dir / "train_config.json").write_bytes(jiter.to_json(vars(args), indent=2))
     print(f"Output directory: {out_dir}")
 
     train_records, dev_records = build_training_records(

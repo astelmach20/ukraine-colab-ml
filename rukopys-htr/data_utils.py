@@ -14,11 +14,11 @@ Schema per metadata.jsonl row:
 from __future__ import annotations
 
 import io
-import json
 import urllib.request
 from pathlib import Path
 from typing import Any, Iterator, Optional
 
+import jiter
 from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None  # Archival scans can exceed Pillow's default 89MP limit
@@ -166,9 +166,7 @@ def format_target_json(
                 "text": text,
             }
         )
-    if compact:
-        return json.dumps(formatted, ensure_ascii=False, separators=(",", ":"))
-    return json.dumps(formatted, ensure_ascii=False, indent=2)
+    return jiter.to_json(formatted, indent=None if compact else 2).decode("utf-8")
 
 
 def build_chat_messages(
@@ -213,10 +211,10 @@ def stream_samples_from_hub(
     count = 0
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         for raw_line in resp:
-            line = raw_line.decode("utf-8").strip()
+            line = raw_line.strip()
             if not line:
                 continue
-            rec = json.loads(line)
+            rec = jiter.from_json(line)
             rec["page_id"] = Path(rec["file_name"]).stem
             rec["split"] = split
             if fetch_images:
@@ -273,12 +271,12 @@ def download_split(
 
     records: list[dict[str, Any]] = []
     meta_path = root / "metadata.jsonl"
-    with open(meta_path, encoding="utf-8") as fh:
+    with open(meta_path, "rb") as fh:
         for line in fh:
             line = line.strip()
             if not line:
                 continue
-            rec = json.loads(line)
+            rec = jiter.from_json(line)
             pid = Path(rec["file_name"]).stem
             if split == "dev" and pid not in dev_ids:
                 continue

@@ -10,3 +10,4 @@ pillow>=10.4.0
 pandas>=2.2.0
 rapidfuzz>=3.10.0
 pyarrow>=17.0.0
+jiter==0.20.1

@@ -4,6 +4,7 @@
 #   "pillow",
 #   "pandas",
 #   "rapidfuzz",
+#   "jiter==0.20.1",
 # ]
 # ///
 """Live zero-GPU smoke test for the RUKOPYS HTR pipeline.
@@ -21,9 +22,10 @@ Streams 5 real pages (metadata + JPEG images) directly from Hugging Face Hub
 
 from __future__ import annotations
 
-import json
 import sys
 from pathlib import Path
+
+import jiter
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -90,7 +92,7 @@ def main() -> None:
 
         # 4. Controlled noisy prediction: drop last line, perturb text & slightly shift bboxes
         noisy = []
-        raw_objs = json.loads(target_json)
+        raw_objs = jiter.from_json(target_json.encode("utf-8"))
         for j, obj in enumerate(raw_objs[:-1]):
             bx = obj["bbox"]
             shifted = [max(0, bx[0] + 2), max(0, bx[1] + 2), min(1000, bx[2] + 2), min(1000, bx[3] + 2)]
@@ -99,7 +101,7 @@ def main() -> None:
                 txt = txt[:-2] + "х"  # inject 1-2 char OCR typo
             noisy.append({"bbox": shifted, "type": obj["type"], "text": txt})
         noisy_parsed, _ = parse_model_reply_to_px(
-            json.dumps(noisy, ensure_ascii=False),
+            jiter.to_json(noisy).decode("utf-8"),
             image_width=orig_w,
             image_height=orig_h,
             sent_size=sent_size,

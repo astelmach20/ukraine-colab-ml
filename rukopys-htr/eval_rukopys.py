@@ -18,7 +18,6 @@ Can be run in two modes:
 from __future__ import annotations
 
 import argparse
-import json
 import statistics
 import sys
 import time
@@ -26,6 +25,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any, Optional
 
+import jiter
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
@@ -104,7 +104,7 @@ def parse_model_reply_to_px(
                     "bbox": [r[k] for k in NAMED_KEYS],
                 }
             converted.append(r)
-        raw_for_norm = json.dumps(converted, ensure_ascii=False)
+        raw_for_norm = jiter.to_json(converted).decode("utf-8")
     else:
         raw_for_norm = raw_reply or ""
 
@@ -206,10 +206,10 @@ def evaluate_predictions(
         raise ValueError("No overlapping page_ids between ground truth and predictions.")
 
     sol_df = pd.DataFrame(
-        [{"image": k, "regions": json.dumps(gt_by_page[k], ensure_ascii=False)} for k in keys]
+        [{"image": k, "regions": jiter.to_json(gt_by_page[k]).decode("utf-8")} for k in keys]
     )
     sub_df = pd.DataFrame(
-        [{"image": k, "regions": json.dumps(pred_regions_by_page[k], ensure_ascii=False)} for k in keys]
+        [{"image": k, "regions": jiter.to_json(pred_regions_by_page[k]).decode("utf-8")} for k in keys]
     )
     det = kaggle_metric.score_detailed(sol_df, sub_df, "image")
     wer = compute_wer_metrics(gt_by_page, pred_regions_by_page, keys)
@@ -220,10 +220,10 @@ def evaluate_predictions(
         grouped[src_by_page[k]].append(k)
     for src, skeys in sorted(grouped.items()):
         s_sol = pd.DataFrame(
-            [{"image": k, "regions": json.dumps(gt_by_page[k], ensure_ascii=False)} for k in skeys]
+            [{"image": k, "regions": jiter.to_json(gt_by_page[k]).decode("utf-8")} for k in skeys]
         )
         s_sub = pd.DataFrame(
-            [{"image": k, "regions": json.dumps(pred_regions_by_page[k], ensure_ascii=False)} for k in skeys]
+            [{"image": k, "regions": jiter.to_json(pred_regions_by_page[k]).decode("utf-8")} for k in skeys]
         )
         sr = kaggle_metric.score_detailed(s_sol, s_sub, "image")
         sw = compute_wer_metrics(gt_by_page, pred_regions_by_page, skeys)
@@ -381,10 +381,10 @@ def run_gpu_evaluation(
 
     # Resume support if interrupted on Colab
     if preds_path.exists():
-        for line in preds_path.read_text(encoding="utf-8").splitlines():
+        for line in preds_path.read_bytes().splitlines():
             if not line.strip():
                 continue
-            row = json.loads(line)
+            row = jiter.from_json(line)
             pred_regions[row["page_id"]] = row["regions"]
             if row.get("latency_s") is not None:
                 latencies.append(row["latency_s"])
@@ -392,7 +392,7 @@ def run_gpu_evaluation(
                 unparsed += 1
         print(f"Resumed {len(pred_regions)} completed pages from {preds_path}")
 
-    with open(preds_path, "a", encoding="utf-8") as fh:
+    with open(preds_path, "ab") as fh:
         for idx, rec in enumerate(records, 1):
             pid = rec["page_id"]
             if pid in pred_regions:
@@ -438,7 +438,7 @@ def run_gpu_evaluation(
             latencies.append(elapsed)
 
             fh.write(
-                json.dumps(
+                jiter.to_json(
                     {
                         "page_id": pid,
                         "source": rec.get("source"),
@@ -448,10 +448,9 @@ def run_gpu_evaluation(
                         "repaired": norm_info["repaired"],
                         "raw": raw_reply,
                         "regions": regions,
-                    },
-                    ensure_ascii=False,
+                    }
                 )
-                + "\n"
+                + b"\n"
             )
             fh.flush()
             if idx % 10 == 0 or idx == len(records):
@@ -467,13 +466,11 @@ def run_gpu_evaluation(
         gpu_hourly_usd=gpu_hourly_usd,
         unparsed_pages=unparsed,
     )
-    (out_dir / f"metrics_{split}.json").write_text(
-        json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    (out_dir / f"metrics_{split}.json").write_bytes(jiter.to_json(metrics, indent=2))
     # Also write official Kaggle submission CSV format
     sub_df = pd.DataFrame(
         [
-            {"image": r["page_id"], "regions": json.dumps(pred_regions.get(r["page_id"], []), ensure_ascii=False)}
+            {"image": r["page_id"], "regions": jiter.to_json(pred_regions.get(r["page_id"], [])).decode("utf-8")}
             for r in records
         ]
     )
@@ -504,10 +501,10 @@ def main() -> None:
         pred_map: dict[str, list[dict[str, Any]]] = {}
         latencies: list[float] = []
         unparsed = 0
-        for line in Path(args.predictions).read_text(encoding="utf-8").splitlines():
+        for line in Path(args.predictions).read_bytes().splitlines():
             if not line.strip():
                 continue
-            row = json.loads(line)
+            row = jiter.from_json(line)
             pred_map[row["page_id"]] = row["regions"]
             if row.get("latency_s") is not None:
                 latencies.append(row["latency_s"])
